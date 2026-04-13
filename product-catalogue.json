@@ -1,6 +1,6 @@
 [
     {
-        "productID": 1,
+        "productCatalogueID": 1,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft Fire HD 2022",
