@@ -1,6 +1,6 @@
 [
     {
-        "productCatalogueID": 1,
+        "productID": 1,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft Fire HD 2022",
@@ -9,7 +9,7 @@
         "basePrice": 1145
     },
     {
-        "productCatalogueID": 2,
+        "productID": 2,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple Spectre 2022",
@@ -18,7 +18,7 @@
         "basePrice": 1533
     },
     {
-        "productCatalogueID": 3,
+        "productID": 3,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft iPad Air 2022",
@@ -27,7 +27,7 @@
         "basePrice": 795
     },
     {
-        "productCatalogueID": 4,
+        "productID": 4,
         "category": "Smartphone",
         "brand": "Google",
         "model": "Google Mi 13 2022",
@@ -36,7 +36,7 @@
         "basePrice": 779
     },
     {
-        "productCatalogueID": 5,
+        "productID": 5,
         "category": "Tablet",
         "brand": "Lenovo",
         "model": "Lenovo M10 2022",
@@ -45,7 +45,7 @@
         "basePrice": 464
     },
     {
-        "productCatalogueID": 6,
+        "productID": 6,
         "category": "Tablet",
         "brand": "Apple",
         "model": "Apple M10 2023",
@@ -54,7 +54,7 @@
         "basePrice": 373
     },
     {
-        "productCatalogueID": 7,
+        "productID": 7,
         "category": "Smartphone",
         "brand": "Google",
         "model": "Google Galaxy S23 2022",
@@ -63,7 +63,7 @@
         "basePrice": 1310
     },
     {
-        "productCatalogueID": 8,
+        "productID": 8,
         "category": "Tablet",
         "brand": "Lenovo",
         "model": "Lenovo M10 2023",
@@ -72,7 +72,7 @@
         "basePrice": 588
     },
     {
-        "productCatalogueID": 9,
+        "productID": 9,
         "category": "Smartphone",
         "brand": "Google",
         "model": "Google Pixel 8 2024",
@@ -81,7 +81,7 @@
         "basePrice": 804
     },
     {
-        "productCatalogueID": 10,
+        "productID": 10,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple Galaxy S23 2023",
@@ -90,7 +90,7 @@
         "basePrice": 1156
     },
     {
-        "productCatalogueID": 11,
+        "productID": 11,
         "category": "Laptop",
         "brand": "HP",
         "model": "HP Pavilion 2024",
@@ -99,7 +99,7 @@
         "basePrice": 2056
     },
     {
-        "productCatalogueID": 12,
+        "productID": 12,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Series 9 2024",
@@ -108,7 +108,7 @@
         "basePrice": 472
     },
     {
-        "productCatalogueID": 13,
+        "productID": 13,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple Pro X 2024",
@@ -117,7 +117,7 @@
         "basePrice": 2139
     },
     {
-        "productCatalogueID": 14,
+        "productID": 14,
         "category": "Laptop",
         "brand": "Asus",
         "model": "Asus ZenBook 2024",
@@ -126,7 +126,7 @@
         "basePrice": 3123
     },
     {
-        "productCatalogueID": 15,
+        "productID": 15,
         "category": "Laptop",
         "brand": "Asus",
         "model": "Asus ZenBook 2023",
@@ -135,7 +135,7 @@
         "basePrice": 899
     },
     {
-        "productCatalogueID": 16,
+        "productID": 16,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Note 20 2024",
@@ -144,7 +144,7 @@
         "basePrice": 405
     },
     {
-        "productCatalogueID": 17,
+        "productID": 17,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft Tab S9 2024",
@@ -153,7 +153,7 @@
         "basePrice": 700
     },
     {
-        "productCatalogueID": 18,
+        "productID": 18,
         "category": "Laptop",
         "brand": "Lenovo",
         "model": "Lenovo XPS 13 2022",
@@ -162,7 +162,7 @@
         "basePrice": 3412
     },
     {
-        "productCatalogueID": 19,
+        "productID": 19,
         "category": "Smartwatch",
         "brand": "Fossil",
         "model": "Fossil Series 9 2024",
@@ -171,7 +171,7 @@
         "basePrice": 664
     },
     {
-        "productCatalogueID": 20,
+        "productID": 20,
         "category": "Smartwatch",
         "brand": "Apple",
         "model": "Apple Forerunner 2023",
@@ -180,7 +180,7 @@
         "basePrice": 330
     },
     {
-        "productCatalogueID": 21,
+        "productID": 21,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon Tab S9 2023",
@@ -189,7 +189,7 @@
         "basePrice": 1180
     },
     {
-        "productCatalogueID": 22,
+        "productID": 22,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Sense 2 2022",
@@ -198,7 +198,7 @@
         "basePrice": 673
     },
     {
-        "productCatalogueID": 23,
+        "productID": 23,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple Pixel 8 2024",
@@ -207,7 +207,7 @@
         "basePrice": 1174
     },
     {
-        "productCatalogueID": 24,
+        "productID": 24,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple iPhone 15 2023",
@@ -216,7 +216,7 @@
         "basePrice": 1195
     },
     {
-        "productCatalogueID": 25,
+        "productID": 25,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft Surface Pro 2023",
@@ -225,7 +225,7 @@
         "basePrice": 415
     },
     {
-        "productCatalogueID": 26,
+        "productID": 26,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Nord 2022",
@@ -234,7 +234,7 @@
         "basePrice": 448
     },
     {
-        "productCatalogueID": 27,
+        "productID": 27,
         "category": "Tablet",
         "brand": "Apple",
         "model": "Apple iPad Air 2024",
@@ -243,7 +243,7 @@
         "basePrice": 767
     },
     {
-        "productCatalogueID": 28,
+        "productID": 28,
         "category": "Smartwatch",
         "brand": "Apple",
         "model": "Apple Series 9 2023",
@@ -252,7 +252,7 @@
         "basePrice": 418
     },
     {
-        "productCatalogueID": 29,
+        "productID": 29,
         "category": "Tablet",
         "brand": "Apple",
         "model": "Apple Tab S9 2024",
@@ -261,7 +261,7 @@
         "basePrice": 1183
     },
     {
-        "productCatalogueID": 30,
+        "productID": 30,
         "category": "Laptop",
         "brand": "Dell",
         "model": "Dell ThinkPad 2024",
@@ -270,7 +270,7 @@
         "basePrice": 1576
     },
     {
-        "productCatalogueID": 31,
+        "productID": 31,
         "category": "Smartwatch",
         "brand": "Garmin",
         "model": "Garmin Series 9 2024",
@@ -279,7 +279,7 @@
         "basePrice": 798
     },
     {
-        "productCatalogueID": 32,
+        "productID": 32,
         "category": "Smartphone",
         "brand": "Google",
         "model": "Google Nord 2024",
@@ -288,7 +288,7 @@
         "basePrice": 422
     },
     {
-        "productCatalogueID": 33,
+        "productID": 33,
         "category": "Tablet",
         "brand": "Apple",
         "model": "Apple Tab S9 2023",
@@ -297,7 +297,7 @@
         "basePrice": 587
     },
     {
-        "productCatalogueID": 34,
+        "productID": 34,
         "category": "Laptop",
         "brand": "HP",
         "model": "HP Spectre 2022",
@@ -306,7 +306,7 @@
         "basePrice": 2886
     },
     {
-        "productCatalogueID": 35,
+        "productID": 35,
         "category": "Smartwatch",
         "brand": "Fitbit",
         "model": "Fitbit Watch6 2024",
@@ -315,7 +315,7 @@
         "basePrice": 717
     },
     {
-        "productCatalogueID": 36,
+        "productID": 36,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung Tab S9 2024",
@@ -324,7 +324,7 @@
         "basePrice": 1181
     },
     {
-        "productCatalogueID": 37,
+        "productID": 37,
         "category": "Smartwatch",
         "brand": "Fossil",
         "model": "Fossil Watch6 2023",
@@ -333,7 +333,7 @@
         "basePrice": 243
     },
     {
-        "productCatalogueID": 38,
+        "productID": 38,
         "category": "Tablet",
         "brand": "Lenovo",
         "model": "Lenovo iPad Air 2023",
@@ -342,7 +342,7 @@
         "basePrice": 321
     },
     {
-        "productCatalogueID": 39,
+        "productID": 39,
         "category": "Smartwatch",
         "brand": "Fitbit",
         "model": "Fitbit Gen 6 2022",
@@ -351,7 +351,7 @@
         "basePrice": 356
     },
     {
-        "productCatalogueID": 40,
+        "productID": 40,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Galaxy S23 2023",
@@ -360,7 +360,7 @@
         "basePrice": 898
     },
     {
-        "productCatalogueID": 41,
+        "productID": 41,
         "category": "Smartwatch",
         "brand": "Garmin",
         "model": "Garmin Watch6 2022",
@@ -369,7 +369,7 @@
         "basePrice": 355
     },
     {
-        "productCatalogueID": 42,
+        "productID": 42,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple ThinkPad 2023",
@@ -378,7 +378,7 @@
         "basePrice": 1326
     },
     {
-        "productCatalogueID": 43,
+        "productID": 43,
         "category": "Smartwatch",
         "brand": "Garmin",
         "model": "Garmin Sense 2 2022",
@@ -387,7 +387,7 @@
         "basePrice": 217
     },
     {
-        "productCatalogueID": 44,
+        "productID": 44,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi Mi 13 2024",
@@ -396,7 +396,7 @@
         "basePrice": 532
     },
     {
-        "productCatalogueID": 45,
+        "productID": 45,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple Galaxy S23 2022",
@@ -405,7 +405,7 @@
         "basePrice": 504
     },
     {
-        "productCatalogueID": 46,
+        "productID": 46,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon Surface Pro 2024",
@@ -414,7 +414,7 @@
         "basePrice": 702
     },
     {
-        "productCatalogueID": 47,
+        "productID": 47,
         "category": "Laptop",
         "brand": "Dell",
         "model": "Dell ThinkPad 2022",
@@ -423,7 +423,7 @@
         "basePrice": 2706
     },
     {
-        "productCatalogueID": 48,
+        "productID": 48,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung Fire HD 2023",
@@ -432,7 +432,7 @@
         "basePrice": 1030
     },
     {
-        "productCatalogueID": 49,
+        "productID": 49,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Sense 2 2023",
@@ -441,7 +441,7 @@
         "basePrice": 618
     },
     {
-        "productCatalogueID": 50,
+        "productID": 50,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi iPhone 15 2024",
@@ -450,7 +450,7 @@
         "basePrice": 958
     },
     {
-        "productCatalogueID": 51,
+        "productID": 51,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Pixel 8 2022",
@@ -459,7 +459,7 @@
         "basePrice": 571
     },
     {
-        "productCatalogueID": 52,
+        "productID": 52,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Pixel 8 2022",
@@ -468,7 +468,7 @@
         "basePrice": 1032
     },
     {
-        "productCatalogueID": 53,
+        "productID": 53,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon Tab S9 2023",
@@ -477,7 +477,7 @@
         "basePrice": 511
     },
     {
-        "productCatalogueID": 54,
+        "productID": 54,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Pixel 8 2022",
@@ -486,7 +486,7 @@
         "basePrice": 645
     },
     {
-        "productCatalogueID": 55,
+        "productID": 55,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi iPhone 15 2022",
@@ -495,7 +495,7 @@
         "basePrice": 634
     },
     {
-        "productCatalogueID": 56,
+        "productID": 56,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon iPad Air 2024",
@@ -504,7 +504,7 @@
         "basePrice": 312
     },
     {
-        "productCatalogueID": 57,
+        "productID": 57,
         "category": "Smartwatch",
         "brand": "Apple",
         "model": "Apple Forerunner 2022",
@@ -513,7 +513,7 @@
         "basePrice": 192
     },
     {
-        "productCatalogueID": 58,
+        "productID": 58,
         "category": "Laptop",
         "brand": "Asus",
         "model": "Asus XPS 13 2022",
@@ -522,7 +522,7 @@
         "basePrice": 2297
     },
     {
-        "productCatalogueID": 59,
+        "productID": 59,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Pixel 8 2022",
@@ -531,7 +531,7 @@
         "basePrice": 863
     },
     {
-        "productCatalogueID": 60,
+        "productID": 60,
         "category": "Laptop",
         "brand": "Lenovo",
         "model": "Lenovo Pavilion 2022",
@@ -540,7 +540,7 @@
         "basePrice": 2340
     },
     {
-        "productCatalogueID": 61,
+        "productID": 61,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi iPhone 15 2024",
@@ -549,7 +549,7 @@
         "basePrice": 654
     },
     {
-        "productCatalogueID": 62,
+        "productID": 62,
         "category": "Tablet",
         "brand": "Lenovo",
         "model": "Lenovo Surface Pro 2024",
@@ -558,7 +558,7 @@
         "basePrice": 858
     },
     {
-        "productCatalogueID": 63,
+        "productID": 63,
         "category": "Smartwatch",
         "brand": "Garmin",
         "model": "Garmin Forerunner 2023",
@@ -567,7 +567,7 @@
         "basePrice": 630
     },
     {
-        "productCatalogueID": 64,
+        "productID": 64,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple Pavilion 2023",
@@ -576,7 +576,7 @@
         "basePrice": 2147
     },
     {
-        "productCatalogueID": 65,
+        "productID": 65,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Mi 13 2023",
@@ -585,7 +585,7 @@
         "basePrice": 968
     },
     {
-        "productCatalogueID": 66,
+        "productID": 66,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Sense 2 2024",
@@ -594,7 +594,7 @@
         "basePrice": 600
     },
     {
-        "productCatalogueID": 67,
+        "productID": 67,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple Pavilion 2023",
@@ -603,7 +603,7 @@
         "basePrice": 3207
     },
     {
-        "productCatalogueID": 68,
+        "productID": 68,
         "category": "Smartphone",
         "brand": "OnePlus",
         "model": "OnePlus Galaxy S23 2024",
@@ -612,7 +612,7 @@
         "basePrice": 1155
     },
     {
-        "productCatalogueID": 69,
+        "productID": 69,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon iPad Air 2024",
@@ -621,7 +621,7 @@
         "basePrice": 1030
     },
     {
-        "productCatalogueID": 70,
+        "productID": 70,
         "category": "Laptop",
         "brand": "Lenovo",
         "model": "Lenovo Macbook Air 2022",
@@ -630,7 +630,7 @@
         "basePrice": 3144
     },
     {
-        "productCatalogueID": 71,
+        "productID": 71,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple iPhone 15 2024",
@@ -639,7 +639,7 @@
         "basePrice": 1166
     },
     {
-        "productCatalogueID": 72,
+        "productID": 72,
         "category": "Smartwatch",
         "brand": "Fitbit",
         "model": "Fitbit Sense 2 2022",
@@ -648,7 +648,7 @@
         "basePrice": 452
     },
     {
-        "productCatalogueID": 73,
+        "productID": 73,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung iPad Air 2023",
@@ -657,7 +657,7 @@
         "basePrice": 709
     },
     {
-        "productCatalogueID": 74,
+        "productID": 74,
         "category": "Tablet",
         "brand": "Microsoft",
         "model": "Microsoft iPad Air 2023",
@@ -666,7 +666,7 @@
         "basePrice": 553
     },
     {
-        "productCatalogueID": 75,
+        "productID": 75,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon Tab S9 2023",
@@ -675,7 +675,7 @@
         "basePrice": 932
     },
     {
-        "productCatalogueID": 76,
+        "productID": 76,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Galaxy S23 2023",
@@ -684,7 +684,7 @@
         "basePrice": 692
     },
     {
-        "productCatalogueID": 77,
+        "productID": 77,
         "category": "Laptop",
         "brand": "Lenovo",
         "model": "Lenovo Pro X 2022",
@@ -693,7 +693,7 @@
         "basePrice": 1700
     },
     {
-        "productCatalogueID": 78,
+        "productID": 78,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi Galaxy S23 2023",
@@ -702,7 +702,7 @@
         "basePrice": 661
     },
     {
-        "productCatalogueID": 79,
+        "productID": 79,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Gen 6 2024",
@@ -711,7 +711,7 @@
         "basePrice": 724
     },
     {
-        "productCatalogueID": 80,
+        "productID": 80,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung Fire HD 2023",
@@ -720,7 +720,7 @@
         "basePrice": 581
     },
     {
-        "productCatalogueID": 81,
+        "productID": 81,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple iPhone 15 2024",
@@ -729,7 +729,7 @@
         "basePrice": 588
     },
     {
-        "productCatalogueID": 82,
+        "productID": 82,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Mi 13 2023",
@@ -738,7 +738,7 @@
         "basePrice": 1426
     },
     {
-        "productCatalogueID": 83,
+        "productID": 83,
         "category": "Laptop",
         "brand": "HP",
         "model": "HP Pavilion 2023",
@@ -747,7 +747,7 @@
         "basePrice": 1678
     },
     {
-        "productCatalogueID": 84,
+        "productID": 84,
         "category": "Laptop",
         "brand": "Lenovo",
         "model": "Lenovo Pro X 2024",
@@ -756,7 +756,7 @@
         "basePrice": 1714
     },
     {
-        "productCatalogueID": 85,
+        "productID": 85,
         "category": "Laptop",
         "brand": "Dell",
         "model": "Dell Spectre 2023",
@@ -765,7 +765,7 @@
         "basePrice": 1529
     },
     {
-        "productCatalogueID": 86,
+        "productID": 86,
         "category": "Smartphone",
         "brand": "Apple",
         "model": "Apple Pixel 8 2022",
@@ -774,7 +774,7 @@
         "basePrice": 706
     },
     {
-        "productCatalogueID": 87,
+        "productID": 87,
         "category": "Laptop",
         "brand": "Dell",
         "model": "Dell Pavilion 2024",
@@ -783,7 +783,7 @@
         "basePrice": 2585
     },
     {
-        "productCatalogueID": 88,
+        "productID": 88,
         "category": "Smartphone",
         "brand": "Samsung",
         "model": "Samsung Nord 2023",
@@ -792,7 +792,7 @@
         "basePrice": 536
     },
     {
-        "productCatalogueID": 89,
+        "productID": 89,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung Surface Pro 2022",
@@ -801,7 +801,7 @@
         "basePrice": 651
     },
     {
-        "productCatalogueID": 90,
+        "productID": 90,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Forerunner 2022",
@@ -810,7 +810,7 @@
         "basePrice": 295
     },
     {
-        "productCatalogueID": 91,
+        "productID": 91,
         "category": "Laptop",
         "brand": "Apple",
         "model": "Apple Pro X 2023",
@@ -819,7 +819,7 @@
         "basePrice": 2253
     },
     {
-        "productCatalogueID": 92,
+        "productID": 92,
         "category": "Smartphone",
         "brand": "Xiaomi",
         "model": "Xiaomi Note 20 2022",
@@ -828,7 +828,7 @@
         "basePrice": 1131
     },
     {
-        "productCatalogueID": 93,
+        "productID": 93,
         "category": "Smartwatch",
         "brand": "Apple",
         "model": "Apple Sense 2 2024",
@@ -837,7 +837,7 @@
         "basePrice": 479
     },
     {
-        "productCatalogueID": 94,
+        "productID": 94,
         "category": "Smartwatch",
         "brand": "Fossil",
         "model": "Fossil Watch6 2024",
@@ -846,7 +846,7 @@
         "basePrice": 179
     },
     {
-        "productCatalogueID": 95,
+        "productID": 95,
         "category": "Tablet",
         "brand": "Samsung",
         "model": "Samsung Tab S9 2023",
@@ -855,7 +855,7 @@
         "basePrice": 364
     },
     {
-        "productCatalogueID": 96,
+        "productID": 96,
         "category": "Smartwatch",
         "brand": "Samsung",
         "model": "Samsung Watch6 2024",
@@ -864,7 +864,7 @@
         "basePrice": 290
     },
     {
-        "productCatalogueID": 97,
+        "productID": 97,
         "category": "Smartwatch",
         "brand": "Apple",
         "model": "Apple Watch6 2024",
@@ -873,7 +873,7 @@
         "basePrice": 666
     },
     {
-        "productCatalogueID": 98,
+        "productID": 98,
         "category": "Tablet",
         "brand": "Amazon",
         "model": "Amazon Surface Pro 2023",
@@ -882,7 +882,7 @@
         "basePrice": 1084
     },
     {
-        "productCatalogueID": 99,
+        "productID": 99,
         "category": "Smartwatch",
         "brand": "Fitbit",
         "model": "Fitbit Forerunner 2024",
@@ -891,7 +891,7 @@
         "basePrice": 154
     },
     {
-        "productCatalogueID": 100,
+        "productID": 100,
         "category": "Laptop",
         "brand": "Asus",
         "model": "Asus Pro X 2024",
